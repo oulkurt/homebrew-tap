@@ -1,6 +1,6 @@
 cask "xtwork" do
-  version "0.2.1"
-  sha256 "c3721d9215454a41a5a48a3dd82d69152d2d88d8b146b8513924ee027a13acb4"
+  version "0.2.2"
+  sha256 "f076b7b1f6a1644317b5952ba2f4b7532dd0d55b67f0575070c1f44fbb15ca38"
 
   url "https://github.com/oulkurt/xiaotong-work-releases/releases/download/v#{version}/xtwork-v2-#{version}-arm64.dmg"
   name "小瞳 Work v2"
